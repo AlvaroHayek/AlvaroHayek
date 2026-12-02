@@ -1,21 +1,21 @@
 <h1 align="center">Hi 👋, I'm Álvaro Hayek Alfonso</h1>
-<h3 align="center">An enthusiastic Unreal and Python developer from Spain.</h3>
+<h3 align="center">A talented Data Scientist and videogame developer from Spain.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alvarohayek&label=Profile%20views&color=0e75b6&style=flat" alt="alvarohayek" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=alvarohayek" alt="alvarohayek" /></a> </p>
 
-- 🔭 I’m currently working on [a Zelda like game in pygame](https://github.com/AlvaroHayek/Python_pygame_Zelda.git)
+- 🔭 I'm currently working in a Real-Time Data observability and lineage platform combining AWS and Databricks (https://github.com/AlvaroHayek/data_platform_lineage).
 
-- 🌱 I’m currently learning **C++**
+- 🌱 Also, I am the lead programmer of an action-medieval videogame called Dominium which is being developed in Unreal Engine 5.
 
-- 👯 I’m looking to collaborate on **Unreal Developments**
+- 👯 I’m looking to work as a **Data Scientist** in Tech Companies.
 
-- 💬 Ask me about **the Unreal Blueprint system and pygame**
+- 💬 Ask me about Databricks, Snowflake, AWS, Python and developing games in Unreal Engine with Blueprints and C++.
 
 - 📫 How to reach me **alvarohayekofficialworkspace@gmail.com**
 
-- ⚡ Fun fact **I create youtube videos and I love videogames https://www.youtube.com/@crossing192**
+- ⚡ Fun fact **I like working with data related to the videogame, movie or streaming industry.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
